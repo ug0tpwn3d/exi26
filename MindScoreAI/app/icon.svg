@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mindGradient" x1="64" y1="120" x2="448" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#64D5FF" />
+      <stop offset="1" stop-color="#A15BFF" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#F6F7FB" />
+  <path
+    d="M152 204c-31 0-56 25-56 56s25 56 56 56h8c10 30 39 52 73 52h8c21 0 39-9 52-24 13 15 31 24 52 24h8c34 0 63-22 73-52h8c31 0 56-25 56-56s-25-56-56-56c-4-26-26-46-53-46-13 0-24 4-34 11-11-20-33-33-58-33-25 0-47 13-58 33-10-7-21-11-34-11-27 0-49 20-53 46Z"
+    stroke="url(#mindGradient)"
+    stroke-width="20"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M192 182c18 4 30 20 30 38" stroke="url(#mindGradient)" stroke-width="18" stroke-linecap="round" />
+  <path d="M327 182c-18 4-30 20-30 38" stroke="url(#mindGradient)" stroke-width="18" stroke-linecap="round" />
+  <path d="M170 248c24 2 42 17 50 38" stroke="url(#mindGradient)" stroke-width="18" stroke-linecap="round" />
+  <path d="M342 248c-24 2-42 17-50 38" stroke="url(#mindGradient)" stroke-width="18" stroke-linecap="round" />
+  <path d="M255 162v72" stroke="url(#mindGradient)" stroke-width="18" stroke-linecap="round" />
+  <path d="M256 306c-28-34-76-38-96-38" stroke="url(#mindGradient)" stroke-width="18" stroke-linecap="round" />
+  <path d="M256 306c28-34 76-38 96-38" stroke="url(#mindGradient)" stroke-width="18" stroke-linecap="round" />
+</svg>
